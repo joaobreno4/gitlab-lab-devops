@@ -1,0 +1,2 @@
+Aplicação de treino para GitLab.
+Aqui vamos praticar versionamento, branches e pipeline.

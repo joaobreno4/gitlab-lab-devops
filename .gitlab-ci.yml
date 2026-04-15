@@ -1,0 +1,8 @@
+stages:
+  - test
+
+test_project:
+  stage: test
+  script:
+    - echo "Executando pipeline de teste no GitLab"
+    - echo "Projeto válido para treinamento"
