@@ -1,8 +1,9 @@
 stages:
   - test
 
-test_project:
+test_job:
   stage: test
+  image: alpine:latest
   script:
-    - echo "Executando pipeline de teste no GitLab"
-    - echo "Projeto válido para treinamento"
+    - echo "Pipeline funcionando 🚀"
+    - echo "Teste executado com sucesso"
