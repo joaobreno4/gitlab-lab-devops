@@ -9,3 +9,4 @@ test_job:
     - echo "Executando pipeline de teste no GitLab"
     - echo "Projeto valido para treinamento"
     - echo "Teste executado com sucesso"
+    - echo "Novo teste"
